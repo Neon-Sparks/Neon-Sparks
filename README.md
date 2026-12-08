@@ -40,6 +40,9 @@ elliptic-curve primality proofs.
 
 ### [Prime-Rich Quadratics](https://github.com/Neon-Sparks/prime-rich-quadratics)
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35251894-blue)](https://doi.org/10.6084/m9.figshare.35251894)
+
+
 Optimising the prime-generating polynomial n² + n + A
 using the Hardy–Littlewood constant.
 
