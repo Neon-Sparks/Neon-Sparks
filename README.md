@@ -53,6 +53,9 @@ using the Hardy–Littlewood constant.
 
 ### [Twin-Prime-Rich Quadratics](https://github.com/Neon-Sparks/Twin-Prime-Rich-Quadratics)
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35259961-blue)](https://doi.org/10.6084/m9.figshare.35259961)
+
+
 Optimising simultaneous primality in the polynomial pair:
 
 - n² + n + A
