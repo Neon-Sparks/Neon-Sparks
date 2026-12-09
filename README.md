@@ -66,6 +66,9 @@ theoretical density calculations and experimental verification.
 
 ### [Twin Prime Constants — kn² ± 1](https://github.com/Neon-Sparks/Twin-Prime-Constants-kn2)
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35260108-blue)](https://doi.org/10.6084/m9.figshare.35260108)
+
+
 Research into squarefree multipliers that maximise
 the Bateman–Horn twin-prime constant.
 
